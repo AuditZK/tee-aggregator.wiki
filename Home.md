@@ -69,7 +69,7 @@ This repository contains the **auditable source code** that runs inside an AMD S
 
 ## Support
 
-- **Security Issues**: Report to security@auditzk.com (see [SECURITY.md](https://github.com/AuditZK/zero-knowledge-aggregator/blob/main/SECURITY.md))
+- **Security Issues**: Report to support@auditzk.com (see [SECURITY.md](https://github.com/AuditZK/zero-knowledge-aggregator/blob/main/SECURITY.md))
 - **General Questions**: Open an [issue](https://github.com/AuditZK/zero-knowledge-aggregator/issues)
 - **Contact**: support@auditzk.com
 
